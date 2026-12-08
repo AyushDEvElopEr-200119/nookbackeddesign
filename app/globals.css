@@ -1,17 +1,17 @@
 /* =========================================================
    Nook design system
-   Brand: deep green (#0f4a3d) + warm amber (#d8923a) on cream
+   Brand: deep green (#0b4b41) + warm amber (#d68f35) on cream
    ========================================================= */
 :root {
-  --green-900: #0a3329;
-  --green-800: #0f4a3d;   /* logo green */
+  --green-900: #063a31;
+  --green-800: #0b4b41;   /* logo green (exact) */
   --green-700: #166050;
   --green-600: #1f7a66;
   --green-200: #c9ddd5;
   --green-100: #e4efea;
   --green-50: #f1f7f4;
-  --amber: #d8923a;       /* logo amber */
-  --amber-600: #bf7a24;
+  --amber: #d68f35;       /* logo amber (exact) */
+  --amber-600: #bd7720;
   --amber-100: #fbeedb;
   --amber-50: #fdf7ee;
   --cream: #faf7f1;

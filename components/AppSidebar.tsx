@@ -10,7 +10,7 @@ import {
 type NavItem = { label: string; icon: React.ReactNode; href?: string; menu?: string[]; badge?: number; isNew?: boolean };
 
 const NAV: NavItem[] = [
-  { label: "Home", icon: <HomeIcon size={22} />, href: "/" },
+  { label: "Home", icon: <HomeIcon size={22} />, href: "/dashboard" },
   { label: "Calendar & pricing", icon: <CalendarIcon size={22} />, menu: ["Calendar", "Open/close rooms", "Copy yearly calendar", "Rate plans", "Value adds", "Availability planner", "Pricing per guest", "Mobile rates"] },
   { label: "Reservations", icon: <ListIcon size={22} />, href: "#" },
   { label: "Property", icon: <PencilIcon size={22} />, badge: 5, menu: ["Quality rating", "Property page score", "General info & property status", "VAT/tax/charges", "Photos", "Property policies", "Reservation policies", "Facilities & services", "Room details", "Room amenities", "Your profile", "View your descriptions"] },
@@ -23,7 +23,7 @@ export default function AppSidebar({ property }: { property: { name: string; id:
 
   return (
     <aside className="side">
-      <Link href="/" className="brand" aria-label={`${BRAND} home`}><Logo tone="light" height={34} /></Link>
+      <Link href="/dashboard" className="brand" aria-label={`${BRAND} home`}><Logo tone="light" height={62} /></Link>
 
       <div className="prop-switch">
         {/* eslint-disable-next-line @next/next/no-img-element */}

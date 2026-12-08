@@ -5,7 +5,7 @@ import { useEffect } from "react";
 // All pages are small and static, so we prefetch them once the app is idle.
 // Every later click is served from the client cache with no network wait.
 const ROUTES = [
-  "/", "/sign-in", "/sign-in/help", "/sign-up",
+  "/sign-in", "/dashboard", "/sign-in/help", "/sign-up",
   "/list-property", "/list-property/count", "/list-property/confirm", "/list-property/channels",
   "/list-property/location", "/list-property/channel-manager", "/list-property/photos",
   "/list-property/languages", "/list-property/review",

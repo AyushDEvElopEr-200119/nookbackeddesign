@@ -1,7 +1,7 @@
 // Pre-compiles every page in dev so the first click on each one is instant.
 // Runs automatically alongside `npm run dev`.
 const ROUTES = [
-  "/", "/sign-in", "/sign-in/help", "/sign-up",
+  "/sign-in", "/dashboard", "/sign-in/help", "/sign-up",
   "/list-property", "/list-property/count", "/list-property/confirm", "/list-property/channels",
   "/list-property/location", "/list-property/channel-manager", "/list-property/photos",
   "/list-property/languages", "/list-property/review",

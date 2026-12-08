@@ -8,8 +8,8 @@ export default function AuthShell({ children }: { children: React.ReactNode }) {
     <div className="auth">
       <aside className="auth-brand">
         <span className="orb o1" /><span className="orb o2" /><span className="orb o3" />
-        <Link href="/" aria-label={`${BRAND} home`} style={{ position: "relative", alignSelf: "flex-start" }}>
-          <Logo tone="light" height={44} />
+        <Link href="/sign-in" aria-label={`${BRAND} home`} style={{ position: "relative", alignSelf: "flex-start" }}>
+          <Logo tone="light" height={88} />
         </Link>
         <h2>Your property, <em>beautifully</em> managed.</h2>
         <p className="lead">List your place, keep your calendar in sync and welcome guests — all from one calm, simple hub.</p>

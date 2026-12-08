@@ -20,7 +20,7 @@ export default function SignInPage() {
       setStep("pass");
     } else {
       if (!password) return setError("Enter your password");
-      router.push("/"); // UI only – no real authentication
+      router.push("/dashboard"); // UI only – no real authentication
     }
   }
 

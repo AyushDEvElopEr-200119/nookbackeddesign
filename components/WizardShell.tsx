@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { BRAND, BRAND_AR } from "@/lib/brand";
+import { BRAND } from "@/lib/brand";
 import Logo from "./Logo";
 import { CheckIcon, INFlag, UserIcon } from "./Icons";
 
@@ -51,7 +51,7 @@ export default function WizardShell({ children, progress }: { children: React.Re
   return (
     <div className="wz">
       <aside className="rail">
-        <Link href="/" className="brand" aria-label={`${BRAND} home`}><Logo tone="light" height={36} /></Link>
+        <Link href="/dashboard" className="brand" aria-label={`${BRAND} home`}><Logo tone="light" height={62} /></Link>
         <h2>List your property</h2>
         <Stepper {...progress} />
         <div className="rail-help">
@@ -59,7 +59,6 @@ export default function WizardShell({ children, progress }: { children: React.Re
           <p>Our partner team can help you set up your listing.</p>
           <a href="#" className="btn btn-light btn-sm">Contact Partner Help</a>
         </div>
-        <p className="ar-tag ar">{BRAND_AR}</p>
       </aside>
 
       <section className="wz-main">
@@ -71,7 +70,7 @@ export default function WizardShell({ children, progress }: { children: React.Re
           <button className="chip" type="button"><INFlag size={18} /> EN</button>
           <a href="#" className="chip">Help</a>
           <Link href="/sign-in" className="chip" aria-label="Account"><UserIcon size={18} /></Link>
-          <Link href="/" className="chip">Save &amp; exit</Link>
+          <Link href="/dashboard" className="chip">Save &amp; exit</Link>
         </header>
         {children}
       </section>

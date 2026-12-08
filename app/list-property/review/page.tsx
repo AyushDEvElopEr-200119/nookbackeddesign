@@ -33,7 +33,7 @@ export default function ReviewStep() {
         </div>
         <div className="wz-actions">
           <Link href="/list-property/languages" className="btn btn-ghost">Back</Link>
-          <Link href="/" className="btn btn-primary push">Go to dashboard</Link>
+          <Link href="/dashboard" className="btn btn-primary push">Go to dashboard</Link>
         </div>
       </main>
     </WizardShell>

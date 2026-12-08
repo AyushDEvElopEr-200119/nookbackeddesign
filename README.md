@@ -12,13 +12,14 @@ npm run dev       # Turbopack dev server + warms up all pages
 npm run preview   # production build + start (real speed)
 ```
 
-Open http://localhost:3000.
+Open http://localhost:3000 — it opens the sign-in page. Any username/password takes you to the dashboard (UI only).
 
 ## Pages
 
 | Route | Screen |
 |---|---|
-| `/` | Dashboard |
+| `/` | Redirects to `/sign-in` (landing page) |
+| `/dashboard` | Dashboard |
 | `/sign-in`, `/sign-in/help`, `/sign-up` | Auth screens |
 | `/list-property` → `/count` → `/confirm` → `/channels` → `/location` → `/channel-manager` → `/photos` → `/languages` → `/review` | Listing wizard |
 
@@ -30,4 +31,4 @@ Build command `next build`, output handled by Vercel.
 ## Brand
 
 Colours live at the top of `app/globals.css` (`--green-800` `#0f4a3d`, `--amber` `#d8923a`).
-The logo is an SVG in `components/Logo.tsx`; the brand name is in `lib/brand.ts`.
+The real logo is in `public/nook-logo.png` (light backgrounds) and `public/nook-logo-light.png` (green backgrounds), used via `components/Logo.tsx`; the brand name is in `lib/brand.ts`.
