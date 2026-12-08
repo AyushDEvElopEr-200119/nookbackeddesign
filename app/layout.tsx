@@ -1,10 +1,14 @@
 import type { Metadata } from "next";
-import { Nunito, Tajawal } from "next/font/google";
+// Fonts are bundled from npm (no download from Google at build time, which can fail on CI/Vercel).
+import "@fontsource/nunito/latin-400.css";
+import "@fontsource/nunito/latin-500.css";
+import "@fontsource/nunito/latin-600.css";
+import "@fontsource/nunito/latin-700.css";
+import "@fontsource/nunito/latin-800.css";
+import "@fontsource/tajawal/arabic-500.css";
+import "@fontsource/tajawal/arabic-700.css";
 import "./globals.css";
 import PrefetchRoutes from "@/components/PrefetchRoutes";
-
-const nunito = Nunito({ subsets: ["latin"], variable: "--font-ui", weight: ["400", "500", "600", "700", "800"] });
-const tajawal = Tajawal({ subsets: ["arabic"], variable: "--font-ar", weight: ["500", "700"] });
 
 export const metadata: Metadata = {
   title: "Nook · Partner Hub",
@@ -13,7 +17,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${nunito.variable} ${tajawal.variable}`}>
+    <html lang="en">
       <body>
         {children}
         <PrefetchRoutes />
