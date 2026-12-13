@@ -29,7 +29,7 @@ function Stepper({ current, subSteps = 1, subIndex = 0, warn = [] }: Progress) {
             <span className="t">
               {s}
               {done && <small>Completed</small>}
-              {cur && <small>Step {subIndex + 1} of {subSteps}</small>}
+              {cur && <small>{subSteps > 1 ? `Step ${subIndex + 1} of ${subSteps}` : "In progress"}</small>}
               {w && <small>Needs attention</small>}
               {cur && subSteps > 1 && (
                 <span className="substeps">
@@ -64,7 +64,7 @@ export default function WizardShell({ children, progress }: { children: React.Re
       <section className="wz-main">
         <header className="wz-top">
           <span className="crumb">
-            <b>{SECTIONS[current]}</b>{subSteps > 1 && ` · Step ${subIndex + 1} of ${subSteps}`}
+            <b>{SECTIONS[current] ?? "All done"}</b>{subSteps > 1 && ` · Step ${subIndex + 1} of ${subSteps}`}
           </span>
           <span className="spacer" />
           <button className="chip" type="button"><INFlag size={18} /> EN</button>

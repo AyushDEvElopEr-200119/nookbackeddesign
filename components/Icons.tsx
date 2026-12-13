@@ -85,7 +85,17 @@ export const PinIcon = ({ size = 16, ...p }: P) => (
 export const LockIcon = ({ size = 20, ...p }: P) => (
   <svg {...base(size, p)}><rect x="5" y="10.5" width="14" height="10" rx="1.5" /><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3M12 14.5v2.5" /></svg>
 );
-export const SignInIcon = ({ size = 20, ...p }: P) => (
+export const EyeOffIcon = ({ size = 18, ...p }: P) => (
+  <svg {...base(size, p)} strokeWidth={2}>
+    <path d="M3 3l18 18M10.6 6.1A10.8 10.8 0 0 1 12 6c6.5 0 10 6 10 6a17 17 0 0 1-3.2 3.8M6.6 7.6C3.7 9.4 2 12 2 12s3.5 6 10 6a9.9 9.9 0 0 0 4.4-1M9.9 10a2.5 2.5 0 0 0 3.6 3.5" />
+  </svg>
+);
+export const PhoneIcon = ({ size = 18, ...p }: P) => (
+  <svg {...base(size, p)}>
+    <rect x="7" y="2.5" width="10" height="19" rx="2" /><path d="M11 18.5h2" />
+  </svg>
+);
+export const SignInIcon =({ size = 20, ...p }: P) => (
   <svg {...base(size, p)}><circle cx="12" cy="12" r="9.5" /><path d="M7 12h10M13 8l4 4-4 4" /></svg>
 );
 export const CheckIcon = ({ size = 14, ...p }: P) => (

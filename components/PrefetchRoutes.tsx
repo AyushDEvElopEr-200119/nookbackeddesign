@@ -8,7 +8,10 @@ const ROUTES = [
   "/sign-in", "/dashboard", "/sign-in/help", "/sign-up",
   "/list-property", "/list-property/count", "/list-property/confirm", "/list-property/channels",
   "/list-property/location", "/list-property/channel-manager", "/list-property/photos",
-  "/list-property/languages", "/list-property/review",
+  "/list-property/languages", "/list-property/rooms", "/list-property/name", "/list-property/amenities",
+  "/list-property/services", "/list-property/rules", "/list-property/host", "/list-property/pricing",
+  "/list-property/pricing/price", "/list-property/pricing/cancellation", "/list-property/pricing/availability",
+  "/list-property/legal", "/list-property/legal/declaration", "/list-property/review",
 ];
 
 export default function PrefetchRoutes() {

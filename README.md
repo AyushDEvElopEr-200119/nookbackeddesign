@@ -21,7 +21,12 @@ Open http://localhost:3000 — it opens the sign-in page. Any username/password 
 | `/` | Redirects to `/sign-in` (landing page) |
 | `/dashboard` | Dashboard |
 | `/sign-in`, `/sign-in/help`, `/sign-up` | Auth screens |
-| `/list-property` → `/count` → `/confirm` → `/channels` → `/location` → `/channel-manager` → `/photos` → `/languages` → `/review` | Listing wizard |
+| `/list-property` → `/count` → `/confirm` → `/channels` → `/location` → `/channel-manager` | Wizard · Basic information |
+| `/list-property/photos` | Wizard · Photos |
+| `/languages` → `/rooms` → `/name` → `/amenities` → `/services` → `/rules` → `/host` | Wizard · Property setup |
+| `/pricing` → `/pricing/price` → `/pricing/cancellation` → `/pricing/availability` | Wizard · Pricing and calendar |
+| `/legal` → `/legal/declaration` | Wizard · Legal information |
+| `/list-property/review` | Wizard · Review and complete (+ success screen) |
 
 ## Deploy to Vercel
 
