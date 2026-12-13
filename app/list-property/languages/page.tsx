@@ -60,7 +60,7 @@ export default function LanguagesStep() {
           </div>
           <div className="spacer-lg" />
         </div>
-        <WizardActions back="/list-property/photos" disabled={data.languages.length === 0} onContinue={() => router.push("/list-property/review")} />
+        <WizardActions back="/list-property/photos" disabled={data.languages.length === 0} onContinue={() => router.push("/list-property/rooms")} />
       </main>
     </WizardShell>
   );
